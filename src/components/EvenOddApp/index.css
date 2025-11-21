@@ -1,0 +1,38 @@
+.container{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    background-image: linear-gradient(to bottom,#ff6e7f, #bfe9ff);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "roboto";
+    border-radius: 10px;
+    padding:20px;
+    
+}
+.heading{
+    font-size: 40px;
+    color:#0f172a;
+}
+.para1{
+    font-size: 34px;
+    color:#334155;
+}
+.para2{
+    font-size: 15px;
+    color:#1e293b;
+}
+.button{
+  padding:20px;
+  padding-left: 25px;
+  padding-right: 25px;
+  color: #0f172a;
+  border-radius: 10px;
+  border-style: none;
+  background-color: #ffffff;
+}
